@@ -93,7 +93,7 @@ Date: ${form.date}
 Time: ${form.time}
 Message: ${form.message}`;
 
-    const url = `https://wa.me/919898762323?text=${encodeURIComponent(message)}`;
+    const url = `https://wa.me/919503893513?text=${encodeURIComponent(message)}`;
     window.open(url, "_blank", "noopener,noreferrer");
   };
 
@@ -234,9 +234,9 @@ Message: ${form.message}`;
       {page === "contact" && (
         <section className="p-6 md:p-10 text-center min-h-[60vh]">
           <SectionTitle title="Contact Us" subtitle="Get in touch with Meera Tours & Travels" />
-          <p className="mt-4">Phone: +91 98987 62323</p>
+          <p className="mt-4">Phone: +91 95038 93513</p>
           <a
-            href="https://wa.me/919898762323"
+            href="https://wa.me/919503893513"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-block mt-6 bg-green-600 text-white px-7 py-3 rounded-lg"
